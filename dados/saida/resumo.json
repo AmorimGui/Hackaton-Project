@@ -404,14 +404,14 @@
     },
     "2026-11": {
       "eolica": {
-        "energia_perdida_gwh": 1244.1,
-        "mw_medios": 1994,
-        "chance_corte": 0.364
+        "energia_perdida_gwh": 1275.4,
+        "mw_medios": 1968,
+        "chance_corte": 0.363
       },
       "solar": {
-        "energia_perdida_gwh": 334.6,
-        "mw_medios": 536,
-        "chance_corte": 0.248
+        "energia_perdida_gwh": 339.9,
+        "mw_medios": 525,
+        "chance_corte": 0.246
       }
     }
   },
@@ -422,16 +422,16 @@
     "fracao_confirmadas": 0.919
   },
   "janelas_ao_vivo": {
-    "periodo": "2026-10-01 a 2026-11-26",
-    "total": 571,
-    "confirmadas": 370,
-    "erradas": 201,
+    "periodo": "2026-10-01 a 2026-11-27",
+    "total": 580,
+    "confirmadas": 376,
+    "erradas": 204,
     "fracao_confirmadas": 0.648,
     "publicadas_antes": {
-      "total": 502,
-      "confirmadas": 328,
-      "erradas": 174,
-      "fracao_confirmadas": 0.653
+      "total": 511,
+      "confirmadas": 334,
+      "erradas": 177,
+      "fracao_confirmadas": 0.654
     }
   },
   "corte_oficial_ons": {
@@ -474,13 +474,13 @@
     }
   },
   "janelas_proximos_dias": {
-    "periodo": "2026-11-27 a 2026-12-04",
-    "total": 1320,
+    "periodo": "2026-11-28 a 2026-12-05",
+    "total": 1312,
     "usinas_com_janela": 153
   },
   "razoes": {
     "nordeste_2026": {
-      "periodo": "2026-01-01 a 2026-11-26",
+      "periodo": "2026-01-01 a 2026-11-27",
       "fracao": {
         "ENE": 0.684,
         "CNF": 0.215,
@@ -488,7 +488,7 @@
       },
       "twh": {
         "CNF": 6.24,
-        "ENE": 19.84,
+        "ENE": 19.87,
         "REL": 2.93
       }
     },
@@ -567,61 +567,61 @@
       "ao_vivo": {
         "ENE": {
           "fracao_do_corte": 0.755,
-          "capturado": 0.961
+          "capturado": 0.96
         },
         "CNF": {
-          "fracao_do_corte": 0.129,
+          "fracao_do_corte": 0.128,
           "capturado": 0.956
         },
         "REL": {
-          "fracao_do_corte": 0.115,
-          "capturado": 0.923
+          "fracao_do_corte": 0.116,
+          "capturado": 0.922
         }
       }
     },
     "por_usina_2026": {
       "CJU_BASAR": {
-        "gwh": 531.0,
+        "gwh": 531.1,
         "fracao": {
-          "ENE": 0.701,
+          "ENE": 0.702,
           "REL": 0.241,
           "CNF": 0.058
         }
       },
       "CJU_BANHZ": {
-        "gwh": 340.1,
+        "gwh": 340.7,
         "fracao": {
-          "ENE": 0.58,
+          "ENE": 0.581,
           "REL": 0.328,
           "CNF": 0.092
         }
       },
       "CJU_RNRDV": {
-        "gwh": 533.4,
+        "gwh": 534.0,
         "fracao": {
-          "ENE": 0.566,
+          "ENE": 0.567,
           "CNF": 0.415,
           "REL": 0.018
         }
       },
       "CJU_RNRVE": {
-        "gwh": 529.6,
+        "gwh": 530.2,
         "fracao": {
-          "CNF": 0.516,
-          "ENE": 0.471,
+          "CNF": 0.515,
+          "ENE": 0.472,
           "REL": 0.013
         }
       },
       "CJU_CEITC": {
-        "gwh": 169.2,
+        "gwh": 169.9,
         "fracao": {
-          "ENE": 0.877,
+          "ENE": 0.878,
           "CNF": 0.084,
           "REL": 0.038
         }
       },
       "CJU_BASSD": {
-        "gwh": 367.5,
+        "gwh": 367.8,
         "fracao": {
           "ENE": 0.771,
           "REL": 0.163,

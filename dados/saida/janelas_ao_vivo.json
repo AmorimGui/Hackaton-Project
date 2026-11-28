@@ -3,7 +3,7 @@
   "limiar": 0.5,
   "regra_resultado": "confirmado quando o ONS registrou corte (GNRa >= 1 MW) em pelo menos metade das meias-horas da janela",
   "inicio": "2026-10-01",
-  "dados_ate": "2026-11-26",
+  "dados_ate": "2026-11-27",
   "publicada_antes_desde": "2026-10-08",
   "nota": "fora da amostra: cada dia é previsto só com dados até 7 dias antes. As previsões de 01 a 07/10 foram publicadas em 07/10; a partir de 08/10, antes de o dia começar (histórico no GitHub)",
   "janelas": [
@@ -1140,6 +1140,26 @@
       "publicada_antes": true
     },
     {
+      "id_ons": "CJU_BASAR",
+      "usina": "Conj. Serra do Assuruá",
+      "uf": "BA",
+      "tipo": "eolica",
+      "data": "2026-11-27",
+      "inicio": "07:00",
+      "fim": "14:00",
+      "chance_prevista": 0.76,
+      "energia_esperada_mwh": 1198,
+      "gpu_horas_esperadas": 1408935,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.71,
+      "energia_cortada_mwh": 89,
+      "gpu_horas_equivalentes": 104515,
+      "razoes_do_corte": {
+        "ENE": 10
+      },
+      "publicada_antes": true
+    },
+    {
       "id_ons": "CJU_BANHZ",
       "usina": "Conj. Novo Horizonte",
       "uf": "BA",
@@ -2269,6 +2289,26 @@
       "gpu_horas_equivalentes": 72761,
       "razoes_do_corte": {
         "ENE": 11
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_BANHZ",
+      "usina": "Conj. Novo Horizonte",
+      "uf": "BA",
+      "tipo": "eolica",
+      "data": "2026-11-27",
+      "inicio": "08:30",
+      "fim": "14:00",
+      "chance_prevista": 0.69,
+      "energia_esperada_mwh": 213,
+      "gpu_horas_esperadas": 251078,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.91,
+      "energia_cortada_mwh": 465,
+      "gpu_horas_equivalentes": 547399,
+      "razoes_do_corte": {
+        "ENE": 10
       },
       "publicada_antes": true
     },
@@ -4427,6 +4467,26 @@
       "gpu_horas_equivalentes": 663720,
       "razoes_do_corte": {
         "ENE": 14
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_RNRDV",
+      "usina": "Conj. Rio do Vento",
+      "uf": "RN",
+      "tipo": "eolica",
+      "data": "2026-11-27",
+      "inicio": "07:00",
+      "fim": "14:00",
+      "chance_prevista": 0.71,
+      "energia_esperada_mwh": 658,
+      "gpu_horas_esperadas": 774578,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.93,
+      "energia_cortada_mwh": 532,
+      "gpu_horas_equivalentes": 626346,
+      "razoes_do_corte": {
+        "ENE": 13
       },
       "publicada_antes": true
     },
@@ -6603,6 +6663,26 @@
       "publicada_antes": true
     },
     {
+      "id_ons": "CJU_RNRVE",
+      "usina": "Conj. Rio do Vento Expansão",
+      "uf": "RN",
+      "tipo": "eolica",
+      "data": "2026-11-27",
+      "inicio": "08:30",
+      "fim": "14:00",
+      "chance_prevista": 0.66,
+      "energia_esperada_mwh": 397,
+      "gpu_horas_esperadas": 467490,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 1.0,
+      "energia_cortada_mwh": 414,
+      "gpu_horas_equivalentes": 486539,
+      "razoes_do_corte": {
+        "ENE": 11
+      },
+      "publicada_antes": true
+    },
+    {
       "id_ons": "CJU_CEITC",
       "usina": "Conj. Itarema V",
       "uf": "CE",
@@ -7740,6 +7820,26 @@
       "publicada_antes": true
     },
     {
+      "id_ons": "CJU_CEITC",
+      "usina": "Conj. Itarema V",
+      "uf": "CE",
+      "tipo": "eolica",
+      "data": "2026-11-27",
+      "inicio": "07:00",
+      "fim": "14:00",
+      "chance_prevista": 0.73,
+      "energia_esperada_mwh": 477,
+      "gpu_horas_esperadas": 560991,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.86,
+      "energia_cortada_mwh": 686,
+      "gpu_horas_equivalentes": 806589,
+      "razoes_do_corte": {
+        "ENE": 12
+      },
+      "publicada_antes": true
+    },
+    {
       "id_ons": "CJU_BASSD",
       "usina": "Conj. Sol do Sertão",
       "uf": "BA",
@@ -8828,8 +8928,8 @@
       "gpu_horas_esperadas": 622461,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 0.69,
-      "energia_cortada_mwh": 520,
-      "gpu_horas_equivalentes": 611989,
+      "energia_cortada_mwh": 525,
+      "gpu_horas_equivalentes": 617934,
       "razoes_do_corte": {
         "REL": 4,
         "ENE": 5
@@ -8874,6 +8974,26 @@
       "gpu_horas_equivalentes": 104308,
       "razoes_do_corte": {
         "ENE": 7
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_BASSD",
+      "usina": "Conj. Sol do Sertão",
+      "uf": "BA",
+      "tipo": "solar",
+      "data": "2026-11-27",
+      "inicio": "07:00",
+      "fim": "13:30",
+      "chance_prevista": 0.63,
+      "energia_esperada_mwh": 476,
+      "gpu_horas_esperadas": 559688,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.85,
+      "energia_cortada_mwh": 309,
+      "gpu_horas_equivalentes": 363154,
+      "razoes_do_corte": {
+        "ENE": 11
       },
       "publicada_antes": true
     },
@@ -10037,6 +10157,24 @@
       "chance_prevista": 0.77,
       "energia_esperada_mwh": 1436,
       "gpu_horas_esperadas": 1689359,
+      "resultado_ons": "errado",
+      "fracao_com_corte": 0.0,
+      "energia_cortada_mwh": 0,
+      "gpu_horas_equivalentes": 0,
+      "razoes_do_corte": {},
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_RNASO",
+      "usina": "Conj. Assu Sol",
+      "uf": "RN",
+      "tipo": "solar",
+      "data": "2026-11-27",
+      "inicio": "06:30",
+      "fim": "17:00",
+      "chance_prevista": 0.77,
+      "energia_esperada_mwh": 1480,
+      "gpu_horas_esperadas": 1741262,
       "resultado_ons": "errado",
       "fracao_com_corte": 0.0,
       "energia_cortada_mwh": 0,
@@ -11247,6 +11385,42 @@
       "razoes_do_corte": {
         "ENE": 10
       },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_CEMTD",
+      "usina": "Conj. Mauriti",
+      "uf": "CE",
+      "tipo": "solar",
+      "data": "2026-11-27",
+      "inicio": "08:00",
+      "fim": "09:00",
+      "chance_prevista": 0.55,
+      "energia_esperada_mwh": 38,
+      "gpu_horas_esperadas": 44615,
+      "resultado_ons": "errado",
+      "fracao_com_corte": 0.0,
+      "energia_cortada_mwh": 0,
+      "gpu_horas_equivalentes": 0,
+      "razoes_do_corte": {},
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_CEMTD",
+      "usina": "Conj. Mauriti",
+      "uf": "CE",
+      "tipo": "solar",
+      "data": "2026-11-27",
+      "inicio": "09:30",
+      "fim": "13:30",
+      "chance_prevista": 0.6,
+      "energia_esperada_mwh": 172,
+      "gpu_horas_esperadas": 201835,
+      "resultado_ons": "errado",
+      "fracao_com_corte": 0.0,
+      "energia_cortada_mwh": 0,
+      "gpu_horas_equivalentes": 0,
+      "razoes_do_corte": {},
       "publicada_antes": true
     }
   ]
