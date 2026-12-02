@@ -1194,7 +1194,7 @@
     "nome": "Conj. Terra Santa",
     "uf": "RN",
     "tipo": "eolica",
-    "agente": "COTESA",
+    "agente": "VOLTALIA",
     "ponto_conexao": "J. CAMARA II - 230 kV (A)",
     "disp_max_mw": 92,
     "jan_jul_2026": {
@@ -2288,7 +2288,7 @@
     "tipo": "eolica",
     "agente": "SPIC BRASIL ENERGIA",
     "ponto_conexao": "J. CAMARA II - 230 kV (A)",
-    "disp_max_mw": 74,
+    "disp_max_mw": 105,
     "jan_jul_2026": {
       "energia_perdida_gwh": 0.0,
       "fracao_meias_horas_com_corte": null
