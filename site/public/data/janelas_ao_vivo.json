@@ -9570,8 +9570,8 @@
       "gpu_horas_esperadas": 563478,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
-      "energia_cortada_mwh": 88,
-      "gpu_horas_equivalentes": 103332,
+      "energia_cortada_mwh": 92,
+      "gpu_horas_equivalentes": 108674,
       "razoes_do_corte": {
         "ENE": 13
       },
@@ -12100,11 +12100,13 @@
       "chance_prevista": 0.55,
       "energia_esperada_mwh": 38,
       "gpu_horas_esperadas": 44615,
-      "resultado_ons": "errado",
-      "fracao_com_corte": 0.0,
-      "energia_cortada_mwh": 0,
-      "gpu_horas_equivalentes": 0,
-      "razoes_do_corte": {},
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 1.0,
+      "energia_cortada_mwh": 130,
+      "gpu_horas_equivalentes": 153371,
+      "razoes_do_corte": {
+        "ENE": 2
+      },
       "publicada_antes": true
     },
     {
@@ -12118,11 +12120,13 @@
       "chance_prevista": 0.6,
       "energia_esperada_mwh": 172,
       "gpu_horas_esperadas": 201835,
-      "resultado_ons": "errado",
-      "fracao_com_corte": 0.0,
-      "energia_cortada_mwh": 0,
-      "gpu_horas_equivalentes": 0,
-      "razoes_do_corte": {},
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 1.0,
+      "energia_cortada_mwh": 494,
+      "gpu_horas_equivalentes": 580732,
+      "razoes_do_corte": {
+        "ENE": 8
+      },
       "publicada_antes": true
     },
     {
@@ -12136,12 +12140,12 @@
       "chance_prevista": 0.87,
       "energia_esperada_mwh": 1213,
       "gpu_horas_esperadas": 1426840,
-      "resultado_ons": "errado",
-      "fracao_com_corte": 0.12,
-      "energia_cortada_mwh": 10,
-      "gpu_horas_equivalentes": 11245,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.94,
+      "energia_cortada_mwh": 921,
+      "gpu_horas_equivalentes": 1083988,
       "razoes_do_corte": {
-        "ENE": 2
+        "ENE": 16
       },
       "publicada_antes": true
     },
@@ -12158,8 +12162,8 @@
       "gpu_horas_esperadas": 1382151,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
-      "energia_cortada_mwh": 657,
-      "gpu_horas_equivalentes": 772698,
+      "energia_cortada_mwh": 1825,
+      "gpu_horas_equivalentes": 2147624,
       "razoes_do_corte": {
         "ENE": 17
       },
@@ -12177,11 +12181,11 @@
       "energia_esperada_mwh": 38,
       "gpu_horas_esperadas": 44959,
       "resultado_ons": "confirmado",
-      "fracao_com_corte": 0.5,
-      "energia_cortada_mwh": 23,
-      "gpu_horas_equivalentes": 26736,
+      "fracao_com_corte": 1.0,
+      "energia_cortada_mwh": 49,
+      "gpu_horas_equivalentes": 57359,
       "razoes_do_corte": {
-        "ENE": 1
+        "ENE": 2
       },
       "publicada_antes": true
     },
@@ -12198,8 +12202,8 @@
       "gpu_horas_esperadas": 196038,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 0.75,
-      "energia_cortada_mwh": 96,
-      "gpu_horas_equivalentes": 112852,
+      "energia_cortada_mwh": 98,
+      "gpu_horas_equivalentes": 115275,
       "razoes_do_corte": {
         "ENE": 6
       },

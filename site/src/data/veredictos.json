@@ -6,11 +6,11 @@
   "RESTRICAO_COFF_FOTOVOLTAICA_2026_08.parquet": "7c609a08af4aece39f0cf42583b7713ab64d73cd347ab572d49124ad592fa791",
   "RESTRICAO_COFF_FOTOVOLTAICA_2026_09.parquet": "3c038ed2d4906d7ec8c9aab7e6aba2c35f5217121a06123b396623593b5aaf5b",
   "RESTRICAO_COFF_EOLICA_2026_10.parquet": "86d1ef723a482ba740c6b1b7bfc6245a857f7b101de55feeddfbd1f19621091f",
-  "RESTRICAO_COFF_EOLICA_2026_11.parquet": "20b2376d4285f1aaf8a1ae72f8962f5f264cba0d9a7e6b66e31f726e4d7084f0",
-  "RESTRICAO_COFF_EOLICA_2026_12.parquet": "32363ff94b7b0499750494da5a8ea2e217f66c5724f5cf782051fbabe9754cd3",
+  "RESTRICAO_COFF_EOLICA_2026_11.parquet": "89abf8ab1af279c4296fc97aabdecda2e7d38050d09af2d9b990231db6fd1e6a",
+  "RESTRICAO_COFF_EOLICA_2026_12.parquet": "a759a353742a1a5040f6c8fb2d68972ba07ad7aabfcca960ed7a9c337be22b5c",
   "RESTRICAO_COFF_FOTOVOLTAICA_2026_10.parquet": "a900724b068437306624381bf70d54df1f83d510b14786f345c0f31836811e9d",
-  "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet": "40592f3121a8d3e85d00c94fdfa5083e3741dda8ae191d764c02cb2fd9a31c5a",
-  "RESTRICAO_COFF_FOTOVOLTAICA_2026_12.parquet": "c1ff9a331fbff24a11febf5e69c1f3cabd157f7114a9bee2e9be0a30b02c55ad"
+  "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet": "c9e4d9d88560b944d8f959d4e263b3f03099673d680fd45e8e0e5b75e5a97f00",
+  "RESTRICAO_COFF_FOTOVOLTAICA_2026_12.parquet": "4a462fcd28469e90d22a9a4ff4736c237a6d745e773caea950f3250afb556e83"
  },
  "url_fontes": "https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/restricao_coff_{eolica|fotovoltaica}_tm/<arquivo>",
  "janelas": {
@@ -9916,7 +9916,7 @@
   "CJU_BASSD|2026-12-01|07:00-13:30": {
    "resultado": "confirmado",
    "fracao_com_corte": 1.0,
-   "energia_cortada_mwh": 88,
+   "energia_cortada_mwh": 92,
    "razoes": {
     "ENE": 13
    },
@@ -11060,32 +11060,36 @@
    "fonte": "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet"
   },
   "CJU_CEMTD|2026-11-27|08:00-09:00": {
-   "resultado": "errado",
-   "fracao_com_corte": 0.0,
-   "energia_cortada_mwh": 0,
-   "razoes": {},
+   "resultado": "confirmado",
+   "fracao_com_corte": 1.0,
+   "energia_cortada_mwh": 130,
+   "razoes": {
+    "ENE": 2
+   },
    "fonte": "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet"
   },
   "CJU_CEMTD|2026-11-27|09:30-13:30": {
-   "resultado": "errado",
-   "fracao_com_corte": 0.0,
-   "energia_cortada_mwh": 0,
-   "razoes": {},
+   "resultado": "confirmado",
+   "fracao_com_corte": 1.0,
+   "energia_cortada_mwh": 494,
+   "razoes": {
+    "ENE": 8
+   },
    "fonte": "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet"
   },
   "CJU_CEMTD|2026-11-28|06:30-15:00": {
-   "resultado": "errado",
-   "fracao_com_corte": 0.12,
-   "energia_cortada_mwh": 10,
+   "resultado": "confirmado",
+   "fracao_com_corte": 0.94,
+   "energia_cortada_mwh": 921,
    "razoes": {
-    "ENE": 2
+    "ENE": 16
    },
    "fonte": "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet"
   },
   "CJU_CEMTD|2026-11-29|06:30-15:00": {
    "resultado": "confirmado",
    "fracao_com_corte": 1.0,
-   "energia_cortada_mwh": 657,
+   "energia_cortada_mwh": 1825,
    "razoes": {
     "ENE": 17
    },
@@ -11093,17 +11097,17 @@
   },
   "CJU_CEMTD|2026-11-30|08:00-09:00": {
    "resultado": "confirmado",
-   "fracao_com_corte": 0.5,
-   "energia_cortada_mwh": 23,
+   "fracao_com_corte": 1.0,
+   "energia_cortada_mwh": 49,
    "razoes": {
-    "ENE": 1
+    "ENE": 2
    },
    "fonte": "RESTRICAO_COFF_FOTOVOLTAICA_2026_11.parquet"
   },
   "CJU_CEMTD|2026-11-30|09:30-13:30": {
    "resultado": "confirmado",
    "fracao_com_corte": 0.75,
-   "energia_cortada_mwh": 96,
+   "energia_cortada_mwh": 98,
    "razoes": {
     "ENE": 6
    },

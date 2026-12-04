@@ -404,21 +404,21 @@
     },
     "2026-11": {
       "eolica": {
-        "energia_perdida_gwh": 1503.7,
-        "mw_medios": 2088,
-        "chance_corte": 0.38
+        "energia_perdida_gwh": 1507.9,
+        "mw_medios": 2094,
+        "chance_corte": 0.382
       },
       "solar": {
-        "energia_perdida_gwh": 421.8,
-        "mw_medios": 586,
-        "chance_corte": 0.262
+        "energia_perdida_gwh": 432.3,
+        "mw_medios": 600,
+        "chance_corte": 0.265
       }
     },
     "2026-12": {
       "eolica": {
-        "energia_perdida_gwh": 71.0,
-        "mw_medios": 1480,
-        "chance_corte": 0.377
+        "energia_perdida_gwh": 75.2,
+        "mw_medios": 1566,
+        "chance_corte": 0.387
       },
       "solar": {
         "energia_perdida_gwh": 8.1,
@@ -436,14 +436,14 @@
   "janelas_ao_vivo": {
     "periodo": "2026-10-01 a 2026-12-02",
     "total": 621,
-    "confirmadas": 414,
-    "erradas": 207,
-    "fracao_confirmadas": 0.667,
+    "confirmadas": 417,
+    "erradas": 204,
+    "fracao_confirmadas": 0.671,
     "publicadas_antes": {
       "total": 552,
-      "confirmadas": 372,
-      "erradas": 180,
-      "fracao_confirmadas": 0.674
+      "confirmadas": 375,
+      "erradas": 177,
+      "fracao_confirmadas": 0.679
     }
   },
   "corte_oficial_ons": {
@@ -487,8 +487,8 @@
   },
   "janelas_proximos_dias": {
     "periodo": "2026-12-03 a 2026-12-10",
-    "total": 1258,
-    "usinas_com_janela": 153
+    "total": 1277,
+    "usinas_com_janela": 154
   },
   "razoes": {
     "nordeste_2026": {
@@ -499,9 +499,9 @@
         "REL": 0.101
       },
       "twh": {
-        "CNF": 6.26,
-        "ENE": 20.29,
-        "REL": 2.99
+        "CNF": 6.27,
+        "ENE": 20.3,
+        "REL": 3.0
       }
     },
     "nordeste_por_mes": {
@@ -558,12 +558,12 @@
       "2026-11": {
         "ENE": 0.827,
         "REL": 0.149,
-        "CNF": 0.023
+        "CNF": 0.024
       },
       "2026-12": {
-        "ENE": 0.737,
-        "REL": 0.189,
-        "CNF": 0.074
+        "ENE": 0.732,
+        "REL": 0.193,
+        "CNF": 0.075
       }
     },
     "captura": {
@@ -588,11 +588,11 @@
         },
         "CNF": {
           "fracao_do_corte": 0.122,
-          "capturado": 0.933
+          "capturado": 0.932
         },
         "REL": {
           "fracao_do_corte": 0.119,
-          "capturado": 0.902
+          "capturado": 0.903
         }
       }
     },
@@ -654,10 +654,10 @@
         }
       },
       "CJU_CEMTD": {
-        "gwh": 149.4,
+        "gwh": 152.6,
         "fracao": {
-          "ENE": 0.947,
-          "CNF": 0.036,
+          "ENE": 0.948,
+          "CNF": 0.035,
           "REL": 0.017
         }
       }
