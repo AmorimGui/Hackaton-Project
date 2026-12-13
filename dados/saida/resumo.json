@@ -416,14 +416,14 @@
     },
     "2026-12": {
       "eolica": {
-        "energia_perdida_gwh": 504.4,
-        "mw_medios": 2102,
-        "chance_corte": 0.413
+        "energia_perdida_gwh": 509.9,
+        "mw_medios": 1932,
+        "chance_corte": 0.38
       },
       "solar": {
-        "energia_perdida_gwh": 112.6,
-        "mw_medios": 469,
-        "chance_corte": 0.266
+        "energia_perdida_gwh": 113.6,
+        "mw_medios": 430,
+        "chance_corte": 0.246
       }
     }
   },
@@ -434,16 +434,16 @@
     "fracao_confirmadas": 0.919
   },
   "janelas_ao_vivo": {
-    "periodo": "2026-10-01 a 2026-12-10",
-    "total": 685,
-    "confirmadas": 470,
-    "erradas": 215,
-    "fracao_confirmadas": 0.686,
+    "periodo": "2026-10-01 a 2026-12-11",
+    "total": 693,
+    "confirmadas": 471,
+    "erradas": 222,
+    "fracao_confirmadas": 0.68,
     "publicadas_antes": {
-      "total": 616,
-      "confirmadas": 428,
-      "erradas": 188,
-      "fracao_confirmadas": 0.695
+      "total": 624,
+      "confirmadas": 429,
+      "erradas": 195,
+      "fracao_confirmadas": 0.688
     }
   },
   "corte_oficial_ons": {
@@ -486,13 +486,13 @@
     }
   },
   "janelas_proximos_dias": {
-    "periodo": "2026-12-11 a 2026-12-18",
-    "total": 1290,
+    "periodo": "2026-12-12 a 2026-12-19",
+    "total": 1287,
     "usinas_com_janela": 154
   },
   "razoes": {
     "nordeste_2026": {
-      "periodo": "2026-01-01 a 2026-12-10",
+      "periodo": "2026-01-01 a 2026-12-11",
       "fracao": {
         "ENE": 0.691,
         "CNF": 0.209,
@@ -561,8 +561,8 @@
         "CNF": 0.024
       },
       "2026-12": {
-        "ENE": 0.852,
-        "CNF": 0.087,
+        "ENE": 0.848,
+        "CNF": 0.092,
         "REL": 0.06
       }
     },
@@ -583,7 +583,7 @@
       },
       "ao_vivo": {
         "ENE": {
-          "fracao_do_corte": 0.767,
+          "fracao_do_corte": 0.766,
           "capturado": 0.956
         },
         "CNF": {
@@ -622,11 +622,11 @@
         }
       },
       "CJU_RNRVE": {
-        "gwh": 536.5,
+        "gwh": 537.0,
         "fracao": {
           "CNF": 0.509,
           "ENE": 0.476,
-          "REL": 0.015
+          "REL": 0.016
         }
       },
       "CJU_CEITC": {
