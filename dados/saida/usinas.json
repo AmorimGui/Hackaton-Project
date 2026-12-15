@@ -2350,5 +2350,19 @@
       "fracao_meias_horas_com_corte": null
     },
     "destaque": false
+  },
+  {
+    "id": "RNSMN1",
+    "nome": "Solar Mundo Novo",
+    "uf": "RN",
+    "tipo": "solar",
+    "agente": "VOLTALIA",
+    "ponto_conexao": "TOUROS - 230 kV (A)",
+    "disp_max_mw": 29,
+    "jan_jul_2026": {
+      "energia_perdida_gwh": 0.0,
+      "fracao_meias_horas_com_corte": null
+    },
+    "destaque": false
   }
 ]
