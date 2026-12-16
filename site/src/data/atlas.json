@@ -26,12 +26,12 @@
    "2026-12-17": {
     "janelas": 160,
     "usinas": 151,
-    "energia_esperada_mwh": 46563
+    "energia_esperada_mwh": 46621
    },
    "2026-12-18": {
     "janelas": 160,
     "usinas": 151,
-    "energia_esperada_mwh": 47403
+    "energia_esperada_mwh": 47477
    },
    "2026-12-19": {
     "janelas": 161,
@@ -41,17 +41,17 @@
    "2026-12-20": {
     "janelas": 163,
     "usinas": 154,
-    "energia_esperada_mwh": 77938
+    "energia_esperada_mwh": 77956
    },
    "2026-12-21": {
     "janelas": 161,
     "usinas": 151,
-    "energia_esperada_mwh": 47132
+    "energia_esperada_mwh": 47194
    },
    "2026-12-22": {
     "janelas": 162,
     "usinas": 151,
-    "energia_esperada_mwh": 46111
+    "energia_esperada_mwh": 46180
    }
   },
   "usinas_com_janela": 154,
@@ -115,8 +115,8 @@
  },
  "kw_por_gpu": 0.85,
  "cambio": {
-  "ptax_venda": 5.7686,
-  "data": "2026-12-14",
+  "ptax_venda": 5.7868,
+  "data": "2026-12-15",
   "fonte": "Banco Central do Brasil, PTAX (API Olinda)"
  },
  "usinas": [
@@ -3873,7 +3873,7 @@
      0.611,
      0.367,
      0.156,
-     0.033,
+     0.044,
      0.0,
      0.0,
      0.0,
@@ -3910,7 +3910,7 @@
     "confirmadas": 57
    },
    "razoes_2026": {
-    "gwh": 379.9,
+    "gwh": 380.0,
     "fracao": {
      "ENE": 0.777,
      "REL": 0.159,
@@ -4208,8 +4208,8 @@
      "gpu_horas_esperadas": 1399676,
      "resultado_ons": "confirmado",
      "fracao_com_corte": 1.0,
-     "energia_cortada_mwh": 2304,
-     "gpu_horas_equivalentes": 2711101,
+     "energia_cortada_mwh": 2329,
+     "gpu_horas_equivalentes": 2739868,
      "razoes_do_corte": {
       "ENE": 18
      },
@@ -4731,10 +4731,10 @@
      0.211,
      0.167,
      0.156,
+     0.144,
+     0.178,
+     0.167,
      0.122,
-     0.156,
-     0.156,
-     0.111,
      0.033,
      0.0,
      0.0,
@@ -4771,7 +4771,7 @@
     "confirmadas": 60
    },
    "razoes_2026": {
-    "gwh": 465.3,
+    "gwh": 465.4,
     "fracao": {
      "ENE": 0.764,
      "CNF": 0.164,
@@ -5026,10 +5026,12 @@
      "energia_esperada_mwh": 1304,
      "gpu_horas_esperadas": 1534391,
      "resultado_ons": "errado",
-     "fracao_com_corte": 0.0,
-     "energia_cortada_mwh": 0,
-     "gpu_horas_equivalentes": 0,
-     "razoes_do_corte": {},
+     "fracao_com_corte": 0.3,
+     "energia_cortada_mwh": 99,
+     "gpu_horas_equivalentes": 116332,
+     "razoes_do_corte": {
+      "CNF": 6
+     },
      "publicada_antes": true,
      "valor_referencia_rs": 74732.0,
      "pld_estimado": true,
@@ -5235,15 +5237,15 @@
      "data": "2026-12-21",
      "inicio": "07:00",
      "fim": "16:30",
-     "chance_prevista": 0.67,
-     "energia_esperada_mwh": 1034,
-     "gpu_horas_esperadas": 1216365,
+     "chance_prevista": 0.68,
+     "energia_esperada_mwh": 1037,
+     "gpu_horas_esperadas": 1219426,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
      "gpu_horas_equivalentes": null,
      "razoes_do_corte": {},
-     "valor_referencia_rs": 59259.0,
+     "valor_referencia_rs": 59430.0,
      "pld_estimado": true,
      "pld_medio_rs_mwh": 57.31
     },
@@ -5256,15 +5258,15 @@
      "data": "2026-12-22",
      "inicio": "07:00",
      "fim": "16:30",
-     "chance_prevista": 0.65,
-     "energia_esperada_mwh": 1000,
-     "gpu_horas_esperadas": 1176623,
+     "chance_prevista": 0.66,
+     "energia_esperada_mwh": 1003,
+     "gpu_horas_esperadas": 1179685,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
      "gpu_horas_equivalentes": null,
      "razoes_do_corte": {},
-     "valor_referencia_rs": 57310.0,
+     "valor_referencia_rs": 57482.0,
      "pld_estimado": true,
      "pld_medio_rs_mwh": 57.31
     }
@@ -7200,7 +7202,7 @@
    },
    "twh": {
     "CNF": 6.35,
-    "ENE": 21.08,
+    "ENE": 21.09,
     "REL": 3.03
    }
   },
@@ -7288,10 +7290,10 @@
     },
     "CNF": {
      "fracao_do_corte": 0.123,
-     "capturado": 0.901
+     "capturado": 0.9
     },
     "REL": {
-     "fracao_do_corte": 0.11,
+     "fracao_do_corte": 0.109,
      "capturado": 0.903
     }
    }
@@ -7486,8 +7488,8 @@
    },
    {
     "mes": "2026-12",
-    "eolica": 2232.0,
-    "solar": 664.0
+    "eolica": 2245.0,
+    "solar": 667.0
    }
   ]
  },
@@ -7531,13 +7533,13 @@
   }
  },
  "impressoes": [
-  "6ec41c00e6447ee958657f1eafaa0326655e524c3f120322fa27cfe9ae02dbdd  chance_corte_por_usina_mes_hora.csv",
-  "07894cf49617e3f6ed1e17be3746d1278e9040d97043ef33ca4482efa0817726  corte_por_estado_mes.csv",
-  "f1cb1926d970ad9f1f26d4115243a84699253b52d33a51ab7394ad801dde31bd  corte_por_razao_mes.csv",
-  "a8250f1084417514edea7d8a37886ff33be0f8b2cd2fff7167a6604420719c4b  janelas_ao_vivo.json",
+  "d23c65b7a2d9dc450679ce755d59cf760d257863eefc8df3c3c4ee4e9c068fb3  chance_corte_por_usina_mes_hora.csv",
+  "b1fd2c1a3e00f2c36b95f20701b6d4ca04e108fd0577a42649feb7f0c864455f  corte_por_estado_mes.csv",
+  "d33194da0dcd493d5b1bd6220381efadfeb37f395c4d9baf450ab7edfcc56a88  corte_por_razao_mes.csv",
+  "12ddb281645e06f230cb2942cb3def90632316859c48383509d4ea888bf77dd0  janelas_ao_vivo.json",
   "23380cbc8bd55eb44c59d22826a0f23ca69b606d312b2c058b2180109d822638  janelas_previstas_ago_set_2026.json",
-  "ac3172646a53003a15b230a94c494bc5634e250db80cda046843bfe0813abd47  janelas_previstas_proximos_dias.json",
-  "25ea6ebe72a3a14346a9e963eb440b98901e9f4bc83b8ef9a9535eafbdeb2129  resumo.json",
+  "a8106cb914f002330fbc39c8889cd69d66e2d4f6b5b28fcfce6db21a8cba951a  janelas_previstas_proximos_dias.json",
+  "671bbe84ecc21c6f3b71e24a3c0e3e0ece37da604d1a307c950170a75da31c47  resumo.json",
   "de88570134504a0a94c0daea0b64f9db0ff97e517e205d69f05fe63406b428f0  teste_retroativo.json",
   "b68705e053c1ab209415c6d1bacb2c1dac18cf0e31b8ae5a43b04de6b6f66513  usinas.json"
  ]

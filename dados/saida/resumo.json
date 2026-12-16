@@ -416,14 +416,14 @@
     },
     "2026-12": {
       "eolica": {
-        "energia_perdida_gwh": 593.9,
-        "mw_medios": 1767,
-        "chance_corte": 0.361
+        "energia_perdida_gwh": 597.4,
+        "mw_medios": 1778,
+        "chance_corte": 0.363
       },
       "solar": {
-        "energia_perdida_gwh": 143.4,
-        "mw_medios": 427,
-        "chance_corte": 0.239
+        "energia_perdida_gwh": 143.7,
+        "mw_medios": 428,
+        "chance_corte": 0.24
       }
     }
   },
@@ -500,7 +500,7 @@
       },
       "twh": {
         "CNF": 6.35,
-        "ENE": 21.08,
+        "ENE": 21.09,
         "REL": 3.03
       }
     },
@@ -588,10 +588,10 @@
         },
         "CNF": {
           "fracao_do_corte": 0.123,
-          "capturado": 0.901
+          "capturado": 0.9
         },
         "REL": {
-          "fracao_do_corte": 0.11,
+          "fracao_do_corte": 0.109,
           "capturado": 0.903
         }
       }
@@ -638,7 +638,7 @@
         }
       },
       "CJU_BASSD": {
-        "gwh": 379.9,
+        "gwh": 380.0,
         "fracao": {
           "ENE": 0.777,
           "REL": 0.159,
@@ -646,7 +646,7 @@
         }
       },
       "CJU_RNASO": {
-        "gwh": 465.3,
+        "gwh": 465.4,
         "fracao": {
           "ENE": 0.764,
           "CNF": 0.164,

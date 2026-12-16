@@ -11002,8 +11002,8 @@
       "gpu_horas_esperadas": 1399676,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
-      "energia_cortada_mwh": 2304,
-      "gpu_horas_equivalentes": 2711101,
+      "energia_cortada_mwh": 2329,
+      "gpu_horas_equivalentes": 2739868,
       "razoes_do_corte": {
         "ENE": 18
       },
@@ -12497,10 +12497,12 @@
       "energia_esperada_mwh": 1304,
       "gpu_horas_esperadas": 1534391,
       "resultado_ons": "errado",
-      "fracao_com_corte": 0.0,
-      "energia_cortada_mwh": 0,
-      "gpu_horas_equivalentes": 0,
-      "razoes_do_corte": {},
+      "fracao_com_corte": 0.3,
+      "energia_cortada_mwh": 99,
+      "gpu_horas_equivalentes": 116332,
+      "razoes_do_corte": {
+        "CNF": 6
+      },
       "publicada_antes": true
     },
     {
