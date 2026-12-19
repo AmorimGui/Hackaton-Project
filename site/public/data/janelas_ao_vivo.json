@@ -3,7 +3,7 @@
   "limiar": 0.5,
   "regra_resultado": "confirmado quando o ONS registrou corte (GNRa >= 1 MW) em pelo menos metade das meias-horas da janela",
   "inicio": "2026-10-01",
-  "dados_ate": "2026-12-17",
+  "dados_ate": "2026-12-18",
   "publicada_antes_desde": "2026-10-08",
   "nota": "fora da amostra: cada dia é previsto só com dados até 7 dias antes. As previsões de 01 a 07/10 foram publicadas em 07/10; a partir de 08/10, antes de o dia começar (histórico no GitHub)",
   "janelas": [
@@ -1559,6 +1559,26 @@
       "publicada_antes": true
     },
     {
+      "id_ons": "CJU_BASAR",
+      "usina": "Conj. Serra do Assuruá",
+      "uf": "BA",
+      "tipo": "eolica",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "14:30",
+      "chance_prevista": 0.76,
+      "energia_esperada_mwh": 1228,
+      "gpu_horas_esperadas": 1444316,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.67,
+      "energia_cortada_mwh": 504,
+      "gpu_horas_equivalentes": 592545,
+      "razoes_do_corte": {
+        "ENE": 10
+      },
+      "publicada_antes": true
+    },
+    {
       "id_ons": "CJU_BANHZ",
       "usina": "Conj. Novo Horizonte",
       "uf": "BA",
@@ -3106,6 +3126,26 @@
       "gpu_horas_equivalentes": 144646,
       "razoes_do_corte": {
         "ENE": 10
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_BANHZ",
+      "usina": "Conj. Novo Horizonte",
+      "uf": "BA",
+      "tipo": "eolica",
+      "data": "2026-12-18",
+      "inicio": "09:00",
+      "fim": "14:00",
+      "chance_prevista": 0.73,
+      "energia_esperada_mwh": 157,
+      "gpu_horas_esperadas": 184795,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.9,
+      "energia_cortada_mwh": 161,
+      "gpu_horas_equivalentes": 189113,
+      "razoes_do_corte": {
+        "ENE": 9
       },
       "publicada_antes": true
     },
@@ -5681,6 +5721,26 @@
       "gpu_horas_equivalentes": 927401,
       "razoes_do_corte": {
         "ENE": 11
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_RNRDV",
+      "usina": "Conj. Rio do Vento",
+      "uf": "RN",
+      "tipo": "eolica",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "14:30",
+      "chance_prevista": 0.77,
+      "energia_esperada_mwh": 677,
+      "gpu_horas_esperadas": 796993,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.67,
+      "energia_cortada_mwh": 760,
+      "gpu_horas_equivalentes": 894626,
+      "razoes_do_corte": {
+        "ENE": 10
       },
       "publicada_antes": true
     },
@@ -8273,6 +8333,26 @@
       "publicada_antes": true
     },
     {
+      "id_ons": "CJU_RNRVE",
+      "usina": "Conj. Rio do Vento Expansão",
+      "uf": "RN",
+      "tipo": "eolica",
+      "data": "2026-12-18",
+      "inicio": "09:00",
+      "fim": "14:00",
+      "chance_prevista": 0.68,
+      "energia_esperada_mwh": 282,
+      "gpu_horas_esperadas": 331638,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.8,
+      "energia_cortada_mwh": 553,
+      "gpu_horas_equivalentes": 651109,
+      "razoes_do_corte": {
+        "ENE": 8
+      },
+      "publicada_antes": true
+    },
+    {
       "id_ons": "CJU_CEITC",
       "usina": "Conj. Itarema V",
       "uf": "CE",
@@ -9823,6 +9903,26 @@
       "gpu_horas_equivalentes": 112097,
       "razoes_do_corte": {
         "ENE": 10
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_CEITC",
+      "usina": "Conj. Itarema V",
+      "uf": "CE",
+      "tipo": "eolica",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "14:00",
+      "chance_prevista": 0.75,
+      "energia_esperada_mwh": 478,
+      "gpu_horas_esperadas": 561920,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.64,
+      "energia_cortada_mwh": 247,
+      "gpu_horas_equivalentes": 290035,
+      "razoes_do_corte": {
+        "ENE": 9
       },
       "publicada_antes": true
     },
@@ -11380,6 +11480,26 @@
       "gpu_horas_equivalentes": 433888,
       "razoes_do_corte": {
         "ENE": 9
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_BASSD",
+      "usina": "Conj. Sol do Sertão",
+      "uf": "BA",
+      "tipo": "solar",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "13:30",
+      "chance_prevista": 0.67,
+      "energia_esperada_mwh": 451,
+      "gpu_horas_esperadas": 530245,
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.62,
+      "energia_cortada_mwh": 242,
+      "gpu_horas_equivalentes": 285002,
+      "razoes_do_corte": {
+        "ENE": 8
       },
       "publicada_antes": true
     },
@@ -12970,6 +13090,24 @@
       "chance_prevista": 0.71,
       "energia_esperada_mwh": 1109,
       "gpu_horas_esperadas": 1305131,
+      "resultado_ons": "errado",
+      "fracao_com_corte": 0.0,
+      "energia_cortada_mwh": 0,
+      "gpu_horas_equivalentes": 0,
+      "razoes_do_corte": {},
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_RNASO",
+      "usina": "Conj. Assu Sol",
+      "uf": "RN",
+      "tipo": "solar",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "16:30",
+      "chance_prevista": 0.7,
+      "energia_esperada_mwh": 1106,
+      "gpu_horas_esperadas": 1300991,
       "resultado_ons": "errado",
       "fracao_com_corte": 0.0,
       "energia_cortada_mwh": 0,
@@ -14636,6 +14774,26 @@
       "gpu_horas_equivalentes": 9562,
       "razoes_do_corte": {
         "ENE": 4
+      },
+      "publicada_antes": true
+    },
+    {
+      "id_ons": "CJU_CEMTD",
+      "usina": "Conj. Mauriti",
+      "uf": "CE",
+      "tipo": "solar",
+      "data": "2026-12-18",
+      "inicio": "07:00",
+      "fim": "13:30",
+      "chance_prevista": 0.63,
+      "energia_esperada_mwh": 238,
+      "gpu_horas_esperadas": 279519,
+      "resultado_ons": "errado",
+      "fracao_com_corte": 0.08,
+      "energia_cortada_mwh": 5,
+      "gpu_horas_equivalentes": 6002,
+      "razoes_do_corte": {
+        "ENE": 1
       },
       "publicada_antes": true
     }
