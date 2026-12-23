@@ -39,19 +39,19 @@
     "energia_esperada_mwh": 77588
    },
    "2026-12-27": {
-    "janelas": 162,
+    "janelas": 161,
     "usinas": 152,
-    "energia_esperada_mwh": 76580
+    "energia_esperada_mwh": 77028
    },
    "2026-12-28": {
     "janelas": 167,
     "usinas": 149,
-    "energia_esperada_mwh": 37505
+    "energia_esperada_mwh": 37577
    },
    "2026-12-29": {
-    "janelas": 164,
+    "janelas": 165,
     "usinas": 148,
-    "energia_esperada_mwh": 38875
+    "energia_esperada_mwh": 39010
    }
   },
   "usinas_com_janela": 154,
@@ -430,8 +430,8 @@
      0.0,
      0.0,
      0.0,
-     0.038,
-     0.202,
+     0.048,
+     0.221,
      0.49,
      0.702,
      0.875,
@@ -440,9 +440,9 @@
      0.894,
      0.885,
      0.817,
-     0.567,
-     0.423,
-     0.24,
+     0.548,
+     0.404,
+     0.221,
      0.048,
      0.0,
      0.0,
@@ -478,10 +478,10 @@
     "confirmadas": 72
    },
    "razoes_2026": {
-    "gwh": 553.6,
+    "gwh": 554.9,
     "fracao": {
      "ENE": 0.713,
-     "REL": 0.232,
+     "REL": 0.231,
      "CNF": 0.055
     }
    },
@@ -772,11 +772,11 @@
      "energia_esperada_mwh": 1557,
      "gpu_horas_esperadas": 1831590,
      "resultado_ons": "confirmado",
-     "fracao_com_corte": 0.95,
-     "energia_cortada_mwh": 823,
-     "gpu_horas_equivalentes": 968102,
+     "fracao_com_corte": 0.85,
+     "energia_cortada_mwh": 2177,
+     "gpu_horas_equivalentes": 2560992,
      "razoes_do_corte": {
-      "ENE": 19
+      "ENE": 17
      },
      "publicada_antes": true,
      "valor_referencia_rs": 89232.0,
@@ -4716,14 +4716,14 @@
      0.0,
      0.0,
      0.019,
-     0.067,
-     0.154,
-     0.192,
-     0.221,
+     0.087,
+     0.163,
+     0.212,
+     0.24,
+     0.269,
      0.25,
-     0.231,
-     0.221,
-     0.192,
+     0.24,
+     0.212,
      0.231,
      0.212,
      0.173,
@@ -4760,12 +4760,12 @@
    },
    "placar_ao_vivo": {
     "janelas": 82,
-    "confirmadas": 64
+    "confirmadas": 65
    },
    "razoes_2026": {
-    "gwh": 468.6,
+    "gwh": 469.5,
     "fracao": {
-     "ENE": 0.763,
+     "ENE": 0.764,
      "CNF": 0.165,
      "REL": 0.071
     }
@@ -5039,11 +5039,13 @@
      "chance_prevista": 0.8,
      "energia_esperada_mwh": 2210,
      "gpu_horas_esperadas": 2600210,
-     "resultado_ons": "errado",
-     "fracao_com_corte": 0.0,
-     "energia_cortada_mwh": 0,
-     "gpu_horas_equivalentes": 0,
-     "razoes_do_corte": {},
+     "resultado_ons": "confirmado",
+     "fracao_com_corte": 0.79,
+     "energia_cortada_mwh": 963,
+     "gpu_horas_equivalentes": 1132848,
+     "razoes_do_corte": {
+      "ENE": 15
+     },
      "publicada_antes": true,
      "valor_referencia_rs": 126655.0,
      "pld_estimado": true,
@@ -5205,17 +5207,17 @@
      "tipo": "solar",
      "destaque": true,
      "data": "2026-12-27",
-     "inicio": "06:30",
+     "inicio": "06:00",
      "fim": "15:30",
-     "chance_prevista": 0.75,
-     "energia_esperada_mwh": 1844,
-     "gpu_horas_esperadas": 2169830,
+     "chance_prevista": 0.78,
+     "energia_esperada_mwh": 1928,
+     "gpu_horas_esperadas": 2267653,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
      "gpu_horas_equivalentes": null,
      "razoes_do_corte": {},
-     "valor_referencia_rs": 105680.0,
+     "valor_referencia_rs": 110494.0,
      "pld_estimado": true,
      "pld_medio_rs_mwh": 57.31
     },
@@ -5958,8 +5960,8 @@
      "gpu_horas_esperadas": 561920,
      "resultado_ons": "confirmado",
      "fracao_com_corte": 1.0,
-     "energia_cortada_mwh": 732,
-     "gpu_horas_equivalentes": 861722,
+     "energia_cortada_mwh": 739,
+     "gpu_horas_equivalentes": 869274,
      "razoes_do_corte": {
       "ENE": 14
      },
@@ -6128,7 +6130,7 @@
      "fim": "14:00",
      "chance_prevista": 0.7,
      "energia_esperada_mwh": 425,
-     "gpu_horas_esperadas": 499604,
+     "gpu_horas_esperadas": 499803,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
@@ -6498,7 +6500,7 @@
     "confirmadas": 63
    },
    "razoes_2026": {
-    "gwh": 161.7,
+    "gwh": 161.8,
     "fracao": {
      "ENE": 0.943,
      "CNF": 0.033,
@@ -6722,8 +6724,8 @@
      "gpu_horas_esperadas": 219046,
      "resultado_ons": "errado",
      "fracao_com_corte": 0.4,
-     "energia_cortada_mwh": 8,
-     "gpu_horas_equivalentes": 9562,
+     "energia_cortada_mwh": 10,
+     "gpu_horas_equivalentes": 11751,
      "razoes_do_corte": {
       "ENE": 4
      },
@@ -6769,7 +6771,7 @@
      "resultado_ons": "confirmado",
      "fracao_com_corte": 1.0,
      "energia_cortada_mwh": 596,
-     "gpu_horas_equivalentes": 700786,
+     "gpu_horas_equivalentes": 701398,
      "razoes_do_corte": {
       "ENE": 17
      },
@@ -6792,7 +6794,7 @@
      "resultado_ons": "confirmado",
      "fracao_com_corte": 1.0,
      "energia_cortada_mwh": 1190,
-     "gpu_horas_equivalentes": 1399927,
+     "gpu_horas_equivalentes": 1400496,
      "razoes_do_corte": {
       "ENE": 17
      },
@@ -6942,7 +6944,7 @@
      "fim": "15:00",
      "chance_prevista": 0.84,
      "energia_esperada_mwh": 1050,
-     "gpu_horas_esperadas": 1235687,
+     "gpu_horas_esperadas": 1235721,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
@@ -6963,7 +6965,7 @@
      "fim": "13:00",
      "chance_prevista": 0.58,
      "energia_esperada_mwh": 145,
-     "gpu_horas_esperadas": 170998,
+     "gpu_horas_esperadas": 171055,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
@@ -6984,7 +6986,7 @@
      "fim": "13:00",
      "chance_prevista": 0.6,
      "energia_esperada_mwh": 156,
-     "gpu_horas_esperadas": 183149,
+     "gpu_horas_esperadas": 183206,
      "resultado_ons": "aguardando_ons",
      "fracao_com_corte": null,
      "energia_cortada_mwh": null,
@@ -7203,12 +7205,12 @@
    "periodo": "2026-01-01 a 2026-12-21",
    "fracao": {
     "ENE": 0.696,
-    "CNF": 0.207,
+    "CNF": 0.206,
     "REL": 0.098
    },
    "twh": {
     "CNF": 6.39,
-    "ENE": 21.54,
+    "ENE": 21.56,
     "REL": 3.03
    }
   },
@@ -7270,8 +7272,8 @@
    },
    "2026-12": {
     "ENE": 0.874,
-    "CNF": 0.092,
-    "REL": 0.035
+    "CNF": 0.091,
+    "REL": 0.034
    }
   },
   "captura": {
@@ -7291,12 +7293,12 @@
    },
    "ao_vivo": {
     "ENE": {
-     "fracao_do_corte": 0.775,
+     "fracao_do_corte": 0.776,
      "capturado": 0.952
     },
     "CNF": {
      "fracao_do_corte": 0.122,
-     "capturado": 0.885
+     "capturado": 0.884
     },
     "REL": {
      "fracao_do_corte": 0.102,
@@ -7308,14 +7310,14 @@
  "ao_vivo": {
   "periodo": "2026-10-01 a 2026-12-21",
   "total": 773,
-  "confirmadas": 534,
-  "erradas": 239,
-  "fracao_confirmadas": 0.691,
+  "confirmadas": 535,
+  "erradas": 238,
+  "fracao_confirmadas": 0.692,
   "publicadas_antes": {
    "total": 704,
-   "confirmadas": 492,
-   "erradas": 212,
-   "fracao_confirmadas": 0.699
+   "confirmadas": 493,
+   "erradas": 211,
+   "fracao_confirmadas": 0.7
   },
   "publicada_antes_desde": "2026-10-08"
  },
@@ -7494,8 +7496,8 @@
    },
    {
     "mes": "2026-12",
-    "eolica": 2246.0,
-    "solar": 674.0
+    "eolica": 2282.0,
+    "solar": 676.0
    }
   ]
  },
@@ -7539,13 +7541,13 @@
   }
  },
  "impressoes": [
-  "f6deb025bc2aec00f62ca647f7d7997ac36ab8338dd55e9182a4e3879f701dc9  chance_corte_por_usina_mes_hora.csv",
-  "27415f72ea8293cd5ffc4714d0b551785b932f39274c2cef77ae5135b81c0df4  corte_por_estado_mes.csv",
-  "926d71b04f5faa488b4195c75ad333cbe6f45b8ee4a48aea22535345f4beeb2d  corte_por_razao_mes.csv",
-  "46450cf0a89fc92d777015e3119017c8ed698c942baaf95d0afc84a20393ba2a  janelas_ao_vivo.json",
+  "3a34782fd18b59b5e610c6de5d714021c7e11613dde53af4c955f936532ce293  chance_corte_por_usina_mes_hora.csv",
+  "35190886e2a3dc9405b19a91481b11ee5008a7bae25912db5ecda17a8ec56371  corte_por_estado_mes.csv",
+  "b41e06d7918976cefebd7070097981f4dd19228244f399c09cae976b3c723dfc  corte_por_razao_mes.csv",
+  "be103193be973a5cc4095055aa4fcf7be8a0e83e22f8173b132be2b977697cdd  janelas_ao_vivo.json",
   "23380cbc8bd55eb44c59d22826a0f23ca69b606d312b2c058b2180109d822638  janelas_previstas_ago_set_2026.json",
-  "cb28289efd9f6f834876866efadfbffa6c6c80db1c6e97ea11fed2a97c1cb832  janelas_previstas_proximos_dias.json",
-  "b7520fbdfd4c8f377953985f4108134e4c08ce67d88bd499090a7ecef02dfc4f  resumo.json",
+  "7dbc0bf983ab88bb2856fca235147455a3911ca425b8db7b0c89dde52fcc17d7  janelas_previstas_proximos_dias.json",
+  "93e143c0357dc0e62f07e94839b06273af45154340a5d11d40c4407aefec9cc3  resumo.json",
   "8eabf4a25667c6a98c548617cb30ed4775acdfe852e87e6172380456678dcbcc  teste_retroativo.json",
   "b68705e053c1ab209415c6d1bacb2c1dac18cf0e31b8ae5a43b04de6b6f66513  usinas.json"
  ]

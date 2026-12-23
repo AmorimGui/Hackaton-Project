@@ -1610,11 +1610,11 @@
       "energia_esperada_mwh": 1557,
       "gpu_horas_esperadas": 1831590,
       "resultado_ons": "confirmado",
-      "fracao_com_corte": 0.95,
-      "energia_cortada_mwh": 823,
-      "gpu_horas_equivalentes": 968102,
+      "fracao_com_corte": 0.85,
+      "energia_cortada_mwh": 2177,
+      "gpu_horas_equivalentes": 2560992,
       "razoes_do_corte": {
-        "ENE": 19
+        "ENE": 17
       },
       "publicada_antes": true
     },
@@ -10219,8 +10219,8 @@
       "gpu_horas_esperadas": 561920,
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
-      "energia_cortada_mwh": 732,
-      "gpu_horas_equivalentes": 861722,
+      "energia_cortada_mwh": 739,
+      "gpu_horas_equivalentes": 869274,
       "razoes_do_corte": {
         "ENE": 14
       },
@@ -13494,11 +13494,13 @@
       "chance_prevista": 0.8,
       "energia_esperada_mwh": 2210,
       "gpu_horas_esperadas": 2600210,
-      "resultado_ons": "errado",
-      "fracao_com_corte": 0.0,
-      "energia_cortada_mwh": 0,
-      "gpu_horas_equivalentes": 0,
-      "razoes_do_corte": {},
+      "resultado_ons": "confirmado",
+      "fracao_com_corte": 0.79,
+      "energia_cortada_mwh": 963,
+      "gpu_horas_equivalentes": 1132848,
+      "razoes_do_corte": {
+        "ENE": 15
+      },
       "publicada_antes": true
     },
     {
@@ -15192,8 +15194,8 @@
       "gpu_horas_esperadas": 219046,
       "resultado_ons": "errado",
       "fracao_com_corte": 0.4,
-      "energia_cortada_mwh": 8,
-      "gpu_horas_equivalentes": 9562,
+      "energia_cortada_mwh": 10,
+      "gpu_horas_equivalentes": 11751,
       "razoes_do_corte": {
         "ENE": 4
       },
@@ -15233,7 +15235,7 @@
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
       "energia_cortada_mwh": 596,
-      "gpu_horas_equivalentes": 700786,
+      "gpu_horas_equivalentes": 701398,
       "razoes_do_corte": {
         "ENE": 17
       },
@@ -15253,7 +15255,7 @@
       "resultado_ons": "confirmado",
       "fracao_com_corte": 1.0,
       "energia_cortada_mwh": 1190,
-      "gpu_horas_equivalentes": 1399927,
+      "gpu_horas_equivalentes": 1400496,
       "razoes_do_corte": {
         "ENE": 17
       },
